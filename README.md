@@ -10,6 +10,26 @@ This repository accompanies the master's dissertation *Estratégias de Rotulagem
 Classificação de Focos de Incêndio por Satélite na Região MATOPIBA*, PPGEE, Universidade
 Federal do Amazonas, 2026.
 
+## Why reuse this
+
+This repository is for labs working on label noise, weak supervision and data-centric
+machine learning. It publishes five label sources over the same NASA FIRMS fire
+detections, with no attempt to reconcile them into one ground truth.
+
+The five references disagree. Pairwise agreement between them runs from a Cohen kappa of
+0.05 to 0.35. The share of detections each source calls real fire runs from 16.4% to
+79.5% over the same 439 detections. That spread is what the dataset is for. It lets you
+measure how a method behaves when the available references do not agree.
+
+`examples/pairwise_agreement.py` reproduces the kappa values from the published files
+alone, and needs only pandas and scikit-learn.
+
+The code is MIT, in [`LICENSE`](LICENSE). The data and the documentation are CC BY 4.0,
+in [`LICENSE-DATA`](LICENSE-DATA). `CITATION.cff` carries the machine readable citation.
+To cite, use the dissertation entry under [Citation](#citation) and the dataset DOI
+[10.5281/zenodo.22651637](https://doi.org/10.5281/zenodo.22651637), which resolves to the
+latest published version.
+
 ---
 
 ## The question
